@@ -1,0 +1,142 @@
+/* ══════════════════════════════════════════════════════
+   SmileCare Dental Clinic – Custom Premium Cursor
+   ══════════════════════════════════════════════════════ */
+
+/* Hide browser cursor on devices with fine-pointer hover support */
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active input,
+  body.custom-cursor-active select,
+  body.custom-cursor-active textarea,
+  body.custom-cursor-active [role="button"] {
+    cursor: none !important;
+  }
+}
+
+/* Custom Cursor Elements */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 100000;
+  transform: translate3d(-50%, -50%, 0);
+  transition: transform 0.1s ease, width 0.25s, height 0.25s, background-color 0.25s;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--secondary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate3d(-50%, -50%, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 
+    width 0.25s cubic-bezier(0.25, 1, 0.5, 1), 
+    height 0.25s cubic-bezier(0.25, 1, 0.5, 1), 
+    background-color 0.25s, 
+    border-color 0.25s, 
+    border-radius 0.25s;
+}
+
+/* Text inside cursor ring */
+.cursor-text {
+  font-family: var(--font-sans);
+  color: white;
+  font-size: 0.55rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Cursor States */
+
+/* Hover state (Buttons, Links) */
+.custom-cursor-dot.cursor-type-hover {
+  width: 4px;
+  height: 4px;
+  background-color: var(--accent);
+}
+
+.custom-cursor-ring.cursor-type-hover {
+  width: 52px;
+  height: 52px;
+  border-color: var(--accent);
+  background-color: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.custom-cursor-ring.cursor-type-hover .cursor-text {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Slider/Card View state (Drag, View overlays) */
+.custom-cursor-dot.cursor-type-slider {
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+
+.custom-cursor-ring.cursor-type-slider {
+  width: 60px;
+  height: 60px;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  box-shadow: 0 8px 24px rgba(14, 165, 233, 0.4);
+}
+
+.custom-cursor-ring.cursor-type-slider .cursor-text {
+  opacity: 1;
+  transform: scale(1);
+  color: white;
+}
+
+/* Text Input hover state */
+.custom-cursor-dot.cursor-type-text {
+  width: 2px;
+  height: 16px;
+  border-radius: 1px;
+  background-color: var(--primary);
+}
+
+.custom-cursor-ring.cursor-type-text {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  border-color: transparent;
+}
+
+/* Hidden state (when mouse leaves window) */
+.custom-cursor-dot.cursor-type-hide,
+.custom-cursor-ring.cursor-type-hide {
+  opacity: 0;
+}
+
+/* Turn off animations/custom cursor on touch screen environments */
+@media (hover: none) {
+  .custom-cursor-dot,
+  .custom-cursor-ring {
+    display: none !important;
+  }
+  body.custom-cursor-active {
+    cursor: auto !important;
+  }
+}
