@@ -1,0 +1,108 @@
+const reviews = [
+    {
+        id: 1,
+        name: 'Arjun Sharma',
+        avatar: 'AS',
+        course: 'Full Stack Development',
+        courseId: 'fsd',
+        batch: 'Batch 12 – Jan 2024',
+        company: 'Infosys',
+        rating: 5,
+        review:
+            'GenZen Academy completely transformed my career. The live project experience and mentor feedback were invaluable. I landed a ₹7.5 LPA package at Infosys within 2 months of completing the course!',
+        avatarColor: '#2563EB',
+    },
+    {
+        id: 2,
+        name: 'Priya Nair',
+        avatar: 'PN',
+        course: 'Data Science',
+        courseId: 'ds',
+        batch: 'Batch 9 – Sep 2023',
+        company: 'TCS Digital',
+        rating: 5,
+        review:
+            'The machine learning curriculum is absolutely top-notch. I had zero coding background and within 5 months I was deploying ML models. The placement team worked tirelessly to get me into TCS Digital.',
+        avatarColor: '#7C3AED',
+    },
+    {
+        id: 3,
+        name: 'Ravi Kumar',
+        avatar: 'RK',
+        course: 'Data Analytics',
+        courseId: 'da',
+        batch: 'Batch 14 – Mar 2024',
+        company: 'Deloitte',
+        rating: 5,
+        review:
+            "The Power BI and SQL training here is exceptional. I could build complete dashboards by week 3! The trainer's industry experience really shows. Got placed at Deloitte as a Data Analyst.",
+        avatarColor: '#3B9AE1',
+    },
+    {
+        id: 4,
+        name: 'Sneha Reddy',
+        avatar: 'SR',
+        course: 'Software Testing',
+        courseId: 'qa',
+        batch: 'Batch 11 – Nov 2023',
+        company: 'Wipro',
+        rating: 5,
+        review:
+            'I was skeptical about switching from a non-IT background, but GenZen made it possible. The Selenium automation training was hands-on and practical. Placed at Wipro as a QA Engineer in just 3 months!',
+        avatarColor: '#D6249F',
+    },
+    {
+        id: 5,
+        name: 'Mohammed Irfan',
+        avatar: 'MI',
+        course: 'Full Stack Development',
+        courseId: 'fsd',
+        batch: 'Batch 13 – Feb 2024',
+        company: 'Zoho Corporation',
+        rating: 5,
+        review:
+            "Best investment I've ever made. The MERN stack curriculum is comprehensive and the capstone project helped me build a real portfolio. Interview prep sessions were incredibly detailed and useful.",
+        avatarColor: '#F97316',
+    },
+    {
+        id: 6,
+        name: 'Ananya Krishnan',
+        avatar: 'AK',
+        course: 'Data Science',
+        courseId: 'ds',
+        batch: 'Batch 10 – Oct 2023',
+        company: 'Accenture AI',
+        rating: 4,
+        review:
+            "The deep learning and NLP modules are world-class. I especially loved the Kaggle competition week — it really pushed us to apply everything we'd learned. Now working as an AI Analyst at Accenture.",
+        avatarColor: '#FBBF24',
+    },
+    {
+        id: 7,
+        name: 'Deepak Verma',
+        avatar: 'DV',
+        course: 'Data Analytics',
+        courseId: 'da',
+        batch: 'Batch 15 – Apr 2024',
+        company: 'EY (Ernst & Young)',
+        rating: 5,
+        review:
+            'The Tableau and Power BI training here surpassed what I saw in other institutes. Real business case studies made everything click. The placement support team was incredibly responsive.',
+        avatarColor: '#2563EB',
+    },
+    {
+        id: 8,
+        name: 'Lakshmi Pradeep',
+        avatar: 'LP',
+        course: 'Software Testing',
+        courseId: 'qa',
+        batch: 'Batch 12 – Jan 2024',
+        company: 'HCL Technologies',
+        rating: 5,
+        review:
+            'GenZen Academy taught me not just tools but the mindset of a great QA engineer. The API testing and performance testing modules were especially valuable. Joined HCL with a 40% salary hike!',
+        avatarColor: '#7C3AED',
+    },
+];
+
+export default reviews;
